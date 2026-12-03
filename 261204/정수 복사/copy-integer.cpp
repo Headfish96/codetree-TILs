@@ -5,7 +5,8 @@ int main() {
     // Please write your code here.
     int a = 3;
     int b = 4;
-    a = b;
-    cout << a*b;
+    b = a;
+
+    cout << a << " " << b << endl << a*b;
     return 0;
 }
